@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Памятка: что делать при обнаружении дрона</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #b0b7c4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+        }
+
+        /* Формат А5 (пол-листа) */
+        .a5-card {
+            width: 100%;
+            max-width: 420px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+            overflow: hidden;
+            page-break-inside: avoid;
+            break-inside: avoid;
+            border: 1px solid #8b9ab0;
+        }
+
+        /* ЛИЦЕВАЯ СТОРОНА — предупреждающий стиль */
+        .front {
+            background: linear-gradient(135deg, #2d2f36 0%, #1e2a2f 100%);
+            padding: 18px 16px 22px;
+            color: #fff2e0;
+        }
+
+        /* ОБОРОТНАЯ СТОРОНА — светлая, инструкционная */
+        .back {
+            background: #fffef7;
+            padding: 18px 16px 22px;
+            border-top: 5px solid #cc5a20;
+        }
+
+        .badge {
+            font-size: 9px;
+            font-weight: 600;
+            background: rgba(255, 100, 30, 0.25);
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 30px;
+            margin-bottom: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .title-main {
+            font-size: 22px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin: 8px 0 12px;
+            text-transform: uppercase;
+            border-left: 4px solid #f57c2e;
+            padding-left: 12px;
+        }
+
+        .warning {
+            background: rgba(245, 124, 46, 0.2);
+            border-radius: 16px;
+            padding: 12px;
+            margin: 14px 0;
+            text-align: center;
+            font-weight: bold;
+            font-size: 13px;
+            border: 1px solid #f57c2e;
+        }
+
+        .rule-list {
+            list-style: none;
+            margin: 10px 0;
+        }
+        .rule-list li {
+            margin: 12px 0;
+            padding-left: 26px;
+            position: relative;
+            font-size: 12px;
+            line-height: 1.35;
+        }
+        .rule-list li::before {
+            content: "⚠️";
+            position: absolute;
+            left: 0;
+            top: -1px;
+            font-size: 14px;
+        }
+
+        .numbers {
+            font-weight: 800;
+            font-size: 16px;
+            color: #f57c2e;
+        }
+
+        .back-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: #cc5a20;
+            border-left: 4px solid #cc5a20;
+            padding-left: 10px;
+            margin: 12px 0 10px;
+        }
+
+        .info-block {
+            background: #fcf6ea;
+            border-radius: 16px;
+            padding: 10px 12px;
+            margin: 10px 0;
+            font-size: 11px;
+            line-height: 1.4;
+            color: #2d3e42;
+            border-left: 3px solid #f57c2e;
+        }
+
+        .green-tip {
+            background: #e7f3e8;
+            border-left-color: #2e7d32;
+        }
+
+        .footer {
+            font-size: 7px;
+            text-align: center;
+            margin-top: 14px;
+            color: #7c7a6e;
+            border-top: 1px solid #e2ddce;
+            padding-top: 8px;
+        }
+
+        .print-btn {
+            background: #cc5a20;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 40px;
+            color: white;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 20px;
+            font-size: 12px;
+            transition: 0.2s;
+        }
+        .print-btn:hover {
+            background: #9e4518;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .a5-card {
+                box-shadow: none;
+                border: 1px solid #aaa;
+                max-width: 100%;
+                margin: 0 auto;
+            }
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div style="display: flex; flex-direction: column; align-items: center;">
+    <!-- ПАМЯТКА НА ПОЛ-ЛИСТА (А5) -->
+    <div class="a5-card">
+        <!-- ЛИЦЕВАЯ СТОРОНА -->
+        <div class="front">
+            <div class="badge">ПАМЯТКА ДЛЯ НАСЕЛЕНИЯ</div>
+            <div class="title-main">ВЫ УВИДЕЛИ ДРОН?</div>
+            <div class="warning">
+                🚁 БЕСПИЛОТНЫЙ ЛЕТАТЕЛЬНЫЙ АППАРАТ — ПОТЕНЦИАЛЬНАЯ УГРОЗА
+            </div>
+            <ul class="rule-list">
+                <li><strong>НЕ ПРИБЛИЖАЙТЕСЬ</strong> — неизвестный дрон может быть опасен.</li>
+                <li><strong>НЕ ТРОГАЙТЕ</strong> и не пытайтесь сбить самостоятельно.</li>
+                <li><strong>НЕ ИСПОЛЬЗУЙТЕ</strong> рядом радиоаппаратуру (пульты, рации).</li>
+                <li><strong>ОТОЙДИТЕ</strong> в безопасное место (за здания, укрытия).</li>
+                <li><strong>ЗАПОМНИТЕ</strong> место, время, направление полёта, приметы.</li>
+            </ul>
+            <div style="background: #b91c1c; border-radius: 12px; padding: 8px; text-align: center; margin-top: 12px; font-weight: bold; font-size: 11px;">
+                📞 НЕМЕДЛЕННО СООБЩИТЕ ПО ТЕЛЕФОНУ 112 ИЛИ 102
+            </div>
+            <div style="font-size: 8px; text-align: center; margin-top: 12px;">➡️ на обороте: подробная инструкция и телефоны</div>
+        </div>
+
+        <!-- ОБОРОТНАЯ СТОРОНА -->
+        <div class="back">
+            <div class="back-title">📌 ЧТО ДЕЛАТЬ ПОШАГОВО</div>
+            <div class="info-block">
+                <strong>1. Оцените ситуацию.</strong> Дрон может быть разведывательным или ударным. Не привлекайте к себе внимание.
+            </div>
+            <div class="info-block">
+                <strong>2. Отойдите в укрытие.</strong> Зайдите в здание, за угол дома, в подъезд. Избегайте открытых пространств.
+            </div>
+            <div class="info-block">
+                <strong>3. Сообщите по телефону:</strong><br>
+                📞 <strong>112</strong> — единая служба спасения<br>
+                📞 <strong>102</strong> — полиция<br>
+                📞 <strong>территориальная оборона</strong> (узнайте местный номер)
+            </div>
+            <div class="info-block green-tip">
+                <strong>✅ Что сообщить оператору:</strong><br>
+                — точное место и время обнаружения<br>
+                — направление и высота полёта дрона<br>
+                — цвет, размер, количество пропеллеров<br>
+                — есть ли подозрительные предметы на дроне
+            </div>
+            <div class="info-block">
+                <strong>4. Предупредите окружающих.</strong> Если вы в общественном месте, спокойно предупредите людей.
+            </div>
+            <div class="info-block">
+                <strong>5. Дождитесь указаний.</strong> Не покидайте укрытие до разрешения сотрудников.
+            </div>
+
+            <div class="back-title">🚫 ЧЕГО ДЕЛАТЬ НЕЛЬЗЯ</div>
+            <div class="info-block">
+                • Фотографировать или снимать дрон на телефон (привлекает внимание).<br>
+                • Пытаться сбить дрон палками, камнями или из оружия.<br>
+                • Приближаться к упавшему дрону — внутри может быть взрывчатка.<br>
+                • Обсуждать местонахождение дрона в соцсетях и мессенджерах.
+            </div>
+
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
